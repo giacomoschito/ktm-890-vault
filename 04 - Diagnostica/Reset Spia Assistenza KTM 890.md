@@ -55,7 +55,7 @@ service nascosto** nel cruscotto TFT, raggiungibile con una combinazione di tast
 4. Compare la schermata dell'**intervallo service**, con km e mesi al prossimo tagliando.
 5. Imposta i valori con ▲/▼ e SET. Due scelte sensate:
    - **15.000 km / 12 mesi**: intervallo ufficiale KTM;
-   - **5.000 km**: se vuoi che la spia ti ricordi il cambio olio anticipato che fai tu (prossimo previsto a ~10.400 km).
+   - **5.000 km**: se vuoi che la spia ti ricordi il cambio olio anticipato che fai tu (il cambio previsto a ~10.400 km è già superato: moto a ~12.000 km al 2026-12-14).
 6. **Per salvare, TIENI PREMUTO SET** per qualche secondo, finché torna la schermata principale.
    ⚠️ **Non usare BACK**: secondo più utenti esce senza salvare.
 7. Spegni il quadro, aspetta 10 secondi, riaccendi: la spia deve essere sparita.

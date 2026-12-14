@@ -13,7 +13,7 @@ tags: #accessori
 | Manopole riscaldate | Aftermarket | Pulsante dedicato lato sinistro manubrio |
 | Porta targa corto | Aftermarket | Omologato |
 | Pacchetto elettronica completo KTM | KTM (originale) | Track mode, Launch Control, tutte le mappature |
-| Bridgestone T32 ant + post | Bridgestone | Montate 2026-05-29 · 120 km percorsi |
+| Bridgestone T32 ant + post | Bridgestone | Montate 2026-05-29 · ~6.700 km percorsi (al 2026-12-14) |
 | Scarico originale KTM | KTM | Rimontato per revisione — da sostituire |
 
 ## In Attesa di Montaggio

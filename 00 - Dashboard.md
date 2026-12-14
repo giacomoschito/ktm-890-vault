@@ -1,7 +1,8 @@
 ---
-km_attuale: 5407
-km_gomme_t32: 0 (da ricalibrare)
-stato_rodaggio: in corso (fase 2)
+km_attuale: 12000
+km_attuale_data: 2026-12-14
+km_gomme_t32: 6700
+stato_rodaggio: completato
 mappatura_attiva: Rain
 ultimo_cambio_olio_km: 5407
 ultimo_cambio_olio_data: 2026-06-05
@@ -17,13 +18,13 @@ ultimo_cambio_olio_data: 2026-06-05
 
 | Parametro | Valore |
 |-----------|--------|
-| Chilometraggio moto | **5.407 km** (confermato da odometro 2026-06-05) |
+| Chilometraggio moto | **~12.000 km** (aggiornato 2026-12-14, valore indicativo — confermare da odometro) |
 | Gomme montate | Bridgestone T32 (dal 29/05/2026) |
-| Km sulle T32 | **~120 km** — fase 2 rodaggio |
-| Rodaggio T32 | Fase 2 — puoi aprire gli angoli progressivamente |
+| Km sulle T32 | **~6.700 km** — controllare usura (vedi sotto) |
+| Rodaggio T32 | ✅ Completato |
 | Mappatura attiva | Rain |
 | Ultimo cambio olio+filtro | 2026-06-05 (DIY) @ 5.407 km |
-| Prossimo cambio olio | ~10.400 km |
+| Prossimo cambio olio | ⚠️ **SUPERATO** — era previsto a ~10.400 km (piano personale ogni 5.000 km). Intervallo ufficiale KTM: 15.000 km / 12 mesi |
 | ⚠️ Open issue | Vite filtro spezzata dentro — da estrarre |
 | ⚠️ Open issue | Spia ASSISTENZA attiva — **reset dal cruscotto** (Settings evidenziato + ▲▼ 5 s) |
 | Pressione ant. | 2,5 bar (verificare!) |
@@ -41,21 +42,23 @@ ultimo_cambio_olio_data: 2026-06-05
 - [ ] **Acquistare estrattore viti spezzate** per vite filtro olio rotta
 - [ ] **Resettare spia ASSISTENZA dal cruscotto** (gratis, senza cavo) — Opzione 0 in [[04 - Diagnostica/Reset Spia Assistenza KTM 890]]
 - [ ] Monitorare zona filtro olio per eventuali trasudazioni nelle prossime uscite
+- [ ] **Cambio olio + filtro** — piano personale superato (~12.000 km vs ~10.400 previsti)
+- [ ] **Controllare profondità battistrada T32** (~6.700 km; TWI 1,6 mm) — soprattutto la posteriore
+- [ ] **Controllare catena** (gioco 20-25 mm, lubrificazione) e pastiglie freno
 
 ---
 
 ## Rodaggio Bridgestone T32
 
 ```
-[━━━━━━━━━━━━░░░░░░░░] 120/200 km (60%)
-Obiettivo: 200 km · Sei in Fase 2 — puoi allargare gli angoli
+[━━━━━━━━━━━━━━━━━━━━] 200/200 km (100%) — completato
 ```
 
 | Soglia | Stato | Azione |
 |--------|-------|--------|
 | 0-100 km | ✅ Completato | — |
-| 100-200 km | **In corso** | Street mode ok, aumenta progressivamente l'angolo |
-| 200+ km | — | Gomme a regime, Sport mode libero |
+| 100-200 km | ✅ Completato | — |
+| 200+ km | ✅ A regime | Gomme a regime, Sport mode libero |
 
 ---
 
@@ -88,9 +91,9 @@ SORT km_previsti ASC
 |-----------|--------|
 | Marca/Modello | Bridgestone Battlax T32 |
 | Data montaggio | 29/05/2026 |
-| Km al montaggio | ~5.500 |
-| Km percorsi | DA AGGIORNARE |
-| Usura stimata | ~0% |
+| Km al montaggio | ~5.300 (stima: odometro 5.407 il 2026-06-05) |
+| Km percorsi | **~6.700** (al 2026-12-14) |
+| Usura stimata | ~65% (su durata media 10.000 km) — verificare il battistrada |
 | Durata stimata | 8.000-12.000 km |
 | Sostituzione prevista | ~13.500-17.500 km |
 

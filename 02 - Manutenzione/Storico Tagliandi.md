@@ -17,8 +17,8 @@ tags: #tagliandi #manutenzione
 
 | Intervento | Km previsti | Data stimata | Priorità |
 |------------|-------------|--------------|----------|
-| Olio + Filtro | 10.000 km | ~fine 2026 | PROSSIMO |
-| Controllo freni | 10.000 km | ~fine 2026 | Media |
+| Olio + Filtro | 10.400 km | ~fine 2026 | ⚠️ SUPERATO (moto a ~12.000 km) |
+| Controllo freni | 10.000 km | ~fine 2026 | ⚠️ Da fare (soglia superata) |
 | Candele | 20.000 km | 2027-2028 | Bassa |
 | Valvole (ispezione) | 20.000 km | 2027-2028 | Bassa |
 | Liquido freni | 2 anni | 2028-05 | Bassa |
@@ -85,6 +85,7 @@ tags: #tagliandi #manutenzione
 | 2026-05-29 | ~5.500 | Sostituzione gomme | Da confermare | Da confermare | Bridgestone T32 ant+post |
 | 2026-06-05 | 5.407 | Cambio olio + filtro (DIY) | DIY garage | Da registrare | ⚠️ Vite filtro spezzata DENTRO — NON rimossa (nessuna trasudazione, prove pomeriggio OK). Da estrarre con attrezzo dedicato. Spia ASSISTENZA ancora attiva — reset via PC da fare. |
 | 2026-06-05 | 5.407 | Rifornimento benzina | Self-service | €14,54 | Mezzo serbatoio già presente |
+| 2026-12-14 | ~12.000 | Aggiornamento chilometraggio | — | — | Valore indicativo comunicato, da confermare con odometro. ~6.600 km dall'ultimo cambio olio: cambio previsto a ~10.400 km superato |
 
 ---
 
@@ -118,6 +119,13 @@ tags: #tagliandi #manutenzione
 > Tagliando completo (filtro aria, candele, ispezione valvole): **~10.000 km originali moto**.
 
 Inserisci promemoria telefono a: **9.900 km** per prenotare/pianificare.
+
+> [!warning] Aggiornamento 2026-12-14 — moto a ~12.000 km
+> Il cambio olio del piano personale (~10.400 km) è **superato di ~1.600 km**: ~6.600 km sull'olio attuale.
+> Non è un'emergenza rispetto all'intervallo ufficiale KTM (15.000 km / 12 mesi dal 2026-06-05, cioè
+> entro ~20.400 km o giugno 2027), ma va pianificato a breve per rispettare il tuo piano.
+> Quando lo fai: estrai prima la vite spezzata del filtro (Open Issue 1) e aggiorna il frontmatter
+> (`ultimo_intervento_km`, `km_previsti`).
 
 ---
 

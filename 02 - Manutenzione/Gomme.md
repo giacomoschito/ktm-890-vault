@@ -12,15 +12,16 @@ tags: #gomme #manutenzione
 ## Bridgestone Battlax T32 — Set #1 (ATTUALE)
 
 > **Montate il:** 2026-05-29
-> **Km moto al montaggio:** 5.500 km
-> **Km percorsi con queste gomme:** 120 km (viaggio Biella → Casa su statali)
-> **Rodaggio:** Fase 2 — 0-100 km completati, ora puoi aumentare progressivamente l'angolo
+> **Km moto al montaggio:** ~5.300 km (stima: il 5.500 iniziale non torna con l'odometro di 5.407 confermato il 2026-06-05)
+> **Km percorsi con queste gomme:** **~6.700 km** (al 2026-12-14, moto a ~12.000 km)
+> **Rodaggio:** ✅ Completato
+> **Da fare:** misurare la profondità del battistrada (TWI 1,6 mm), soprattutto la posteriore
 
 ---
 data_montaggio: 2026-05-29
-km_montaggio: 5500
-km_percorsi: 0
-usura_stimata: 0%
+km_montaggio: 5300
+km_percorsi: 6700
+usura_stimata: ~65%
 type: gomme
 prossimo_intervento: false
 ---
@@ -64,6 +65,7 @@ prossimo_intervento: false
 |------|---------|----------|------------|---------------|----------------|------|
 | 2026-05-29 | 5.500 | 0 km | 0% | 2,5 bar | 2,9 bar | Montaggio nuovo set — Biella |
 | 2026-05-29 | 5.620 | 120 km | ~1% | — | — | Rientro da Biella su statali, prime curve |
+| 2026-12-14 | ~12.000 | ~6.700 km | ~65% (stima) | — | — | Aggiornamento km indicativo. Misurare battistrada |
 
 ### Formula Usura Stimata
 ```
