@@ -89,13 +89,17 @@ def status() -> MaintenanceStatus:
 
     km_left = s.km_mancanti
     if km_left is not None:
-        if km_left <= 200:
+        if km_left < 0:
+            s.alerts.append(f"SCADUTO: {s.tipo_prossimo or 'intervento'} superato di {-km_left} km")
+        elif km_left <= 200:
             s.alerts.append(f"URGENTE: {s.tipo_prossimo or 'intervento'} tra {km_left} km")
         elif km_left <= 1000:
             s.alerts.append(f"In arrivo: {s.tipo_prossimo or 'intervento'} tra {km_left} km")
 
     days = s.giorni_mancanti
-    if days is not None and days <= 14:
+    if days is not None and days < 0:
+        s.alerts.append(f"SCADUTO per tempo: intervento in ritardo di {-days} giorni")
+    elif days is not None and days <= 14:
         s.alerts.append(f"Promemoria tempo: intervento entro {days} giorni")
 
     return s
